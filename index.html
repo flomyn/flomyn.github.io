@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flomyn · Apps for Android</title>
+<style>
+  :root {
+    --page: #f6f3ee; --card: #fffdf9; --line: rgba(31, 27, 22, .10);
+    --text1: #1f1b16; --text2: #574f45; --text3: #7a7166;
+    --accent: #8a6a3c; --accent-soft: rgba(138, 106, 60, .10);
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0e131b; --card: #151b25; --line: rgba(236, 239, 244, .08);
+      --text1: #eceff4; --text2: #a3abb8; --text3: #8a93a3;
+      --accent: #d4b88c; --accent-soft: rgba(212, 184, 140, .10);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--page); color: var(--text1);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text2); font-size: 15px; text-decoration: none; }
+  .mark { width: 28px; height: 28px; flex: none; }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; margin: 20px 0 8px; }
+  .meta { color: var(--text3); font-size: 14px; margin: 0; }
+  .glance {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 20px 4px; margin: 28px 0 36px;
+  }
+  .glance h2 { margin-top: 0; }
+  .glance ul { list-style: none; padding: 0; margin: 0; }
+  .glance li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 0 0 16px; color: var(--text2); }
+  .glance li strong { color: var(--text1); font-weight: 600; }
+  .glance svg { width: 20px; height: 20px; margin-top: 3px; color: var(--accent); }
+  h2 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 36px 0 8px; }
+  h3 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
+  p, li { color: var(--text2); }
+  p { margin: 0 0 12px; }
+  ul.plain { padding-left: 20px; margin: 0 0 12px; }
+  ul.plain li { margin-bottom: 6px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
+  th { color: var(--text1); font-weight: 600; width: 34%; }
+  td { color: var(--text2); }
+  .note { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; color: var(--text1); margin: 16px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text3); font-size: 14px; }
+  @media (max-width: 480px) { h1 { font-size: 28px; } th { width: 40%; } }
+  @media print { body { background: #fff; color: #000; } .glance { border-color: #ccc; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Flomyn</h1><p class="meta">Games and apps for Android</p></header>
+  <section class="glance" aria-label="Apps">
+    <ul>
+      <li><span><svg class="mark" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="1" y="1" width="26" height="26" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+        <path d="M7 19 H12 V12 H17 V8 H21" fill="none" stroke="#d4b88c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="21" cy="8" r="2.2" fill="#d4b88c"/>
+      </svg></span><span><strong><a href="flashpath/">FlashPath</a></strong>: a memory puzzle game. <a href="flashpath/privacy/">Privacy policy</a></span></li>
+    </ul>
+  </section>
+  <footer>Contact: <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a></footer>
+</div>
+</body>
+</html>
