@@ -3,73 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flomyn · Apps for Android</title>
-<style>
-  :root {
-    --page: #f6f3ee; --card: #fffdf9; --line: rgba(31, 27, 22, .10);
-    --text1: #1f1b16; --text2: #574f45; --text3: #7a7166;
-    --accent: #8a6a3c; --accent-soft: rgba(138, 106, 60, .10);
-    --radius: 16px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --page: #0e131b; --card: #151b25; --line: rgba(236, 239, 244, .08);
-      --text1: #eceff4; --text2: #a3abb8; --text3: #8a93a3;
-      --accent: #d4b88c; --accent-soft: rgba(212, 184, 140, .10);
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0; background: var(--page); color: var(--text1);
-    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
-  header { margin-bottom: 32px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: var(--text2); font-size: 15px; text-decoration: none; }
-  .mark { width: 28px; height: 28px; flex: none; }
-  h1 { font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; margin: 20px 0 8px; }
-  .meta { color: var(--text3); font-size: 14px; margin: 0; }
-  .glance {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px 20px 4px; margin: 28px 0 36px;
-  }
-  .glance h2 { margin-top: 0; }
-  .glance ul { list-style: none; padding: 0; margin: 0; }
-  .glance li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 0 0 16px; color: var(--text2); }
-  .glance li strong { color: var(--text1); font-weight: 600; }
-  .glance svg { width: 20px; height: 20px; margin-top: 3px; color: var(--accent); }
-  h2 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 36px 0 8px; }
-  h3 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
-  p, li { color: var(--text2); }
-  p { margin: 0 0 12px; }
-  ul.plain { padding-left: 20px; margin: 0 0 12px; }
-  ul.plain li { margin-bottom: 6px; }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
-  th { color: var(--text1); font-weight: 600; width: 34%; }
-  td { color: var(--text2); }
-  .note { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; color: var(--text1); margin: 16px 0; }
-  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text3); font-size: 14px; }
-  @media (max-width: 480px) { h1 { font-size: 28px; } th { width: 40%; } }
-  @media print { body { background: #fff; color: #000; } .glance { border-color: #ccc; } }
-</style>
+<title>Flomyn · Games and apps for Android</title>
+<meta name="description" content="Flomyn makes small, carefully finished games and apps for Android. Our first game is FlashPath, a memory puzzle.">
+<meta name="theme-color" content="#0e131b">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://flomyn.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flomyn · Games and apps for Android">
+<meta property="og:description" content="Flomyn makes small, carefully finished games and apps for Android. Our first game is FlashPath, a memory puzzle.">
+<meta property="og:url" content="https://flomyn.github.io/">
+<meta property="og:image" content="https://flomyn.github.io/assets/og-flashpath.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div class="wrap">
-  <header><h1>Flomyn</h1><p class="meta">Games and apps for Android</p></header>
-  <section class="glance" aria-label="Apps">
-    <ul>
-      <li><span><svg class="mark" viewBox="0 0 28 28" aria-hidden="true">
-        <rect x="1" y="1" width="26" height="26" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
-        <path d="M7 19 H12 V12 H17 V8 H21" fill="none" stroke="#d4b88c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="21" cy="8" r="2.2" fill="#d4b88c"/>
-      </svg></span><span><strong><a href="flashpath/">FlashPath</a></strong>: a memory puzzle game. <a href="flashpath/privacy/">Privacy policy</a></span></li>
-    </ul>
-  </section>
-  <footer>Contact: <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a></footer>
-</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="/">Flomyn</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/flashpath/">FlashPath</a>
+    <a href="/flashpath/privacy/">Privacy</a>
+    <a class="optional" href="mailto:flomyn100@gmail.com">Contact</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <h1>Small games,<br>carefully finished.</h1>
+  <p class="lede">Flomyn makes games and apps for Android. We would rather build one thing properly than ten things quickly. FlashPath is our first.</p>
+</div></section>
+
+<section class="flush"><div class="wrap">
+  <div class="showcase">
+    <div class="text">
+      <div class="app-id"><img src="/assets/flashpath-icon-192.png" width="56" height="56" alt=""><div><b>FlashPath</b><span>Memory puzzle for Android</span></div></div>
+      <h2>See the path once. Then walk it.</h2>
+      <p class="lede">A route lights up across the board for a few seconds and disappears. Getting to the other side is up to your memory.</p>
+      <div class="actions"><a class="btn btn-primary" href="/flashpath/">See the game</a><span class="muted">Coming soon to Google Play</span></div>
+    </div>
+    <div class="art">
+      <div class="phone"><img src="/assets/screen-preview.webp" width="540" height="1170" alt="FlashPath level 6 with the route lit up in green on the board"></div>
+      <div class="phone"><img src="/assets/screen-home.webp" width="540" height="1170" alt="FlashPath home screen with the Explorer character"></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap contact-card">
+  <div><h2>Get in touch</h2><p class="lede">Found a bug, or have a question about one of our apps? Write to us.</p></div>
+  <a class="btn" href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <span>© 2026 Flomyn</span>
+  <nav aria-label="Footer">
+    <a href="/flashpath/">FlashPath</a>
+    <a href="/flashpath/privacy/">Privacy policy</a>
+    <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>
+  </nav>
+</div></footer>
 </body>
 </html>

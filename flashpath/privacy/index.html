@@ -3,95 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · FlashPath</title>
-<meta name="description" content="How the FlashPath memory game handles your data: progress stays on your device, ads by Google AdMob with your consent, no accounts.">
+<title>Privacy policy · FlashPath</title>
+<meta name="description" content="How the FlashPath memory game handles your data: progress stays on your device, ads by Google AdMob, no accounts.">
+<meta name="theme-color" content="#0e131b">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://flomyn.github.io/flashpath/privacy/">
-<style>
-  :root {
-    --page: #f6f3ee; --card: #fffdf9; --line: rgba(31, 27, 22, .10);
-    --text1: #1f1b16; --text2: #574f45; --text3: #7a7166;
-    --accent: #8a6a3c; --accent-soft: rgba(138, 106, 60, .10);
-    --radius: 16px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --page: #0e131b; --card: #151b25; --line: rgba(236, 239, 244, .08);
-      --text1: #eceff4; --text2: #a3abb8; --text3: #8a93a3;
-      --accent: #d4b88c; --accent-soft: rgba(212, 184, 140, .10);
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0; background: var(--page); color: var(--text1);
-    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
-  header { margin-bottom: 32px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: var(--text2); font-size: 15px; text-decoration: none; }
-  .mark { width: 28px; height: 28px; flex: none; }
-  h1 { font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; margin: 20px 0 8px; }
-  .meta { color: var(--text3); font-size: 14px; margin: 0; }
-  .glance {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px 20px 4px; margin: 28px 0 36px;
-  }
-  .glance h2 { margin-top: 0; }
-  .glance ul { list-style: none; padding: 0; margin: 0; }
-  .glance li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 0 0 16px; color: var(--text2); }
-  .glance li strong { color: var(--text1); font-weight: 600; }
-  .glance svg { width: 20px; height: 20px; margin-top: 3px; color: var(--accent); }
-  h2 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 36px 0 8px; }
-  h3 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
-  p, li { color: var(--text2); }
-  p { margin: 0 0 12px; }
-  ul.plain { padding-left: 20px; margin: 0 0 12px; }
-  ul.plain li { margin-bottom: 6px; }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
-  th { color: var(--text1); font-weight: 600; width: 34%; }
-  td { color: var(--text2); }
-  .note { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; color: var(--text1); margin: 16px 0; }
-  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text3); font-size: 14px; }
-  @media (max-width: 480px) { h1 { font-size: 28px; } th { width: 40%; } }
-  @media print { body { background: #fff; color: #000; } .glance { border-color: #ccc; } }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy policy · FlashPath">
+<meta property="og:description" content="How the FlashPath memory game handles your data: progress stays on your device, ads by Google AdMob, no accounts.">
+<meta property="og:url" content="https://flomyn.github.io/flashpath/privacy/">
+<meta property="og:image" content="https://flomyn.github.io/assets/og-flashpath.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <a class="brand" href="../">
-      <svg class="mark" viewBox="0 0 28 28" aria-hidden="true">
-        <rect x="1" y="1" width="26" height="26" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
-        <path d="M7 19 H12 V12 H17 V8 H21" fill="none" stroke="#d4b88c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="21" cy="8" r="2.2" fill="#d4b88c"/>
-      </svg>
-      FlashPath
-    </a>
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated 14 December 2026 · Applies to the FlashPath app for Android</p>
-  </header>
-
-  <section class="glance" aria-labelledby="glance">
-    <h2 id="glance">In short</h2>
-    <ul>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18h4"/></svg>
-        <span><strong>Your progress stays on your phone.</strong> Levels, stars, crystals and settings are saved only on your device. We have no servers and no accounts.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h6M7 14h10"/></svg>
-        <span><strong>Ads are shown by Google AdMob.</strong> Google may use your device's advertising ID. Where the law requires it, you are asked for consent first, and you can change it later in Settings.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>
-        <span><strong>We do not sell your data</strong>, and the app has no analytics or tracking of its own.</span></li>
-    </ul>
-  </section>
-
-  <h2>Who we are</h2>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="/">Flomyn</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/flashpath/">FlashPath</a>
+    <a href="/flashpath/privacy/" aria-current="page">Privacy</a>
+    <a class="optional" href="mailto:flomyn100@gmail.com">Contact</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap doc-layout">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#who-we-are">Who we are</a></li><li><a href="#information-stored-on-your-device">Information stored on your device</a></li><li><a href="#advertising-google-admob">Advertising (Google AdMob)</a></li><li><a href="#purchases-google-play">Purchases (Google Play)</a></li><li><a href="#reminders-notifications">Reminders (notifications)</a></li><li><a href="#other-services-the-app-connects-to">Other services the app connects to</a></li><li><a href="#children">Children</a></li><li><a href="#data-security-and-retention">Data security and retention</a></li><li><a href="#your-rights">Your rights</a></li><li><a href="#changes-to-this-policy">Changes to this policy</a></li></ol></nav>
+  <article class="doc">
+    <h1>Privacy policy</h1>
+    <p class="meta">Last updated 14 December 2026 · Applies to the FlashPath app for Android, made by Flomyn</p>
+    <div class="summary">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18h4"/></svg>
+        <p><strong>Your progress stays on your phone.</strong> Levels, stars, crystals and settings are saved only on your device. We have no servers and no accounts.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h6M7 14h10"/></svg>
+        <p><strong>Ads are shown by Google AdMob.</strong> Google may use your device's advertising ID. Where the law requires it, you are asked for consent first, and you can change it later in Settings.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>
+        <p><strong>We do not sell your data</strong>, and the app has no analytics or tracking of its own.</p></div>
+    </div>
+    <h2 id="who-we-are">Who we are</h2>
   <p>FlashPath is a memory puzzle game: a path lights up on a grid, and you walk it from memory. This policy explains what information the app uses and why. If you have a question, write to <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>.</p>
 
-  <h2>Information stored on your device</h2>
+  <h2 id="information-stored-on-your-device">Information stored on your device</h2>
   <p>To remember your game, FlashPath saves the following <strong>only on your phone</strong>, using Android's local app storage:</p>
-  <ul class="plain">
+  <ul>
     <li>Game progress: levels reached, stars, perfect runs, crystals, power-ups and characters you unlocked</li>
     <li>Daily challenge, weekly expedition, quests, streaks and statistics</li>
     <li>Settings such as sound, music, vibration, controls and reminders</li>
@@ -99,27 +57,27 @@
   </ul>
   <p>This information never leaves your device and is not sent to us. Uninstalling the app or clearing its data in Android settings deletes it.</p>
 
-  <h2>Advertising (Google AdMob)</h2>
+  <h2 id="advertising-google-admob">Advertising (Google AdMob)</h2>
   <p>FlashPath is free and shows ads provided by Google AdMob: a full-screen ad after some levels, and optional rewarded ads you choose to watch (for example to continue a level or double crystals).</p>
   <p>To show and measure ads, Google may collect and process information from your device, such as the advertising ID, device and app information, approximate location from your IP address, and how you interact with ads. Google handles this information under its own privacy policy.</p>
-  <ul class="plain">
+  <ul>
     <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
   </ul>
   <h3>Your choices</h3>
-  <ul class="plain">
+  <ul>
     <li><strong>Consent:</strong> in the EEA, the UK and other regions where it is required, the app shows Google's consent form before personalised ads are used. You can review your choice at any time from <em>Settings → Ad privacy choices</em> in the app.</li>
     <li><strong>Advertising ID:</strong> you can reset or delete it in your phone's Android settings (<em>Settings → Privacy → Ads</em>).</li>
     <li><strong>No ads:</strong> the optional "Remove ads" purchase turns off the ads between levels.</li>
   </ul>
 
-  <h2>Purchases (Google Play)</h2>
+  <h2 id="purchases-google-play">Purchases (Google Play)</h2>
   <p>The optional "Remove ads" purchase is handled entirely by Google Play Billing. We never see or store your payment details. Google's handling of the payment is covered by the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
 
-  <h2>Reminders (notifications)</h2>
+  <h2 id="reminders-notifications">Reminders (notifications)</h2>
   <p>If you turn on daily streak reminders, the app schedules them on your phone. Nothing is sent to a server. You can turn them off in the app's settings or in Android's notification settings at any time.</p>
 
-  <h2>Other services the app connects to</h2>
+  <h2 id="other-services-the-app-connects-to">Other services the app connects to</h2>
   <table>
     <tbody>
       <tr><th scope="row">Google Fonts</th><td>The app downloads its typefaces from Google's font servers the first time it needs them. Like any web request, this shares your IP address with Google.</td></tr>
@@ -128,21 +86,30 @@
     </tbody>
   </table>
 
-  <h2>Children</h2>
+  <h2 id="children">Children</h2>
   <p>FlashPath is a general-audience game and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided information through the app, contact us and we will help remove it.</p>
 
-  <h2>Data security and retention</h2>
+  <h2 id="data-security-and-retention">Data security and retention</h2>
   <p>Your game data stays in the app's private storage on your phone, protected by Android. We keep no copy of it. Information collected by Google for ads and payments is kept according to Google's policies linked above.</p>
 
-  <h2>Your rights</h2>
+  <h2 id="your-rights">Your rights</h2>
   <p>Because we do not hold your personal data, there is nothing for us to access, correct or delete on our side. You can delete all app data at any time by uninstalling FlashPath or clearing its storage. For data processed by Google, use the controls described in Google's privacy policy. Depending on where you live (for example under the GDPR or CCPA), you may have additional rights; contact us and we will help.</p>
 
-  <h2>Changes to this policy</h2>
+  <h2 id="changes-to-this-policy">Changes to this policy</h2>
   <p>If the app starts using information in a new way, we will update this page and change the date at the top.</p>
 
-  <div class="note">Questions about privacy? Email <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>.</div>
-
-  <footer>FlashPath · <a href="../">About the app</a></footer>
+  
+    <p class="callout">Questions about privacy? Email <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>.</p>
+  </article>
 </div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <span>© 2026 Flomyn</span>
+  <nav aria-label="Footer">
+    <a href="/flashpath/">FlashPath</a>
+    <a href="/flashpath/privacy/">Privacy policy</a>
+    <a href="mailto:flomyn100@gmail.com">flomyn100@gmail.com</a>
+  </nav>
+</div></footer>
 </body>
 </html>

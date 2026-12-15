@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flomyn.github.io/sitemap.xml
